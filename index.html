@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List - The Mission</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>📝 To-Do List Sederhana</h1>
+      <p>List Tugasmu, dan segera selesaikan!</p>
+    </div>
+
+    <!-- Profile Section -->
+    <div class="profile-section">
+      <div class="avatar">👤</div>
+      <div class="profile-info">
+        <h3 id="user-name">Fikhrul Ady</h3>
+        <p id="user-title">HRD</p>
+      </div>
+    </div>
+
+    <!-- Time Display -->
+    <div class="time-display" id="current-time">Rabu, 29 Oktober 2025</div>
+
+    <!-- Input Section -->
+    <div class="input-section">
+      <textarea
+        id="task-input"
+        placeholder="List dan isi tugasmu disini..."
+      ></textarea>
+      <div class="priority-section">
+        <button class="priority-btn low" data-priority="Low">
+          prioritas rendah
+        </button>
+        <button class="priority-btn medium" data-priority="Medium">
+          prioritas sedang
+        </button>
+        <button class="priority-btn high" data-priority="High">
+          paling utama
+        </button>
+      </div>
+      <button class="btn-submit" id="add-task-btn">Tambah Tugas</button>
+      <button class="btn-delete-all" id="delete-all-btn">
+        Hapus Semua Tugas
+      </button>
+    </div>
+
+    <!-- To Do Section -->
+    <h2 class="section-title">✅ To Do</h2>
+    <ul class="task-list" id="todo-list">
+      <!-- Task items will be inserted here -->
+    </ul>
+
+    <!-- Done Section -->
+    <h2 class="section-title">✔️ Done</h2>
+    <ul class="task-list" id="done-list">
+      <!-- Completed tasks will be inserted here -->
+    </ul>
+
+    <script src="script.js"></script>
+  </body>
+</html>
